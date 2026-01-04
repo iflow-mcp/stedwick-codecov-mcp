@@ -1,5 +1,5 @@
 {
-  "name": "codecov-mcp-server",
+  "name": "@iflow-mcp/stedwick-codecov-mcp-server",
   "version": "0.1.5",
   "description": "A Codecov Model Context Protocol server",
   "keywords": [
@@ -19,7 +19,7 @@
   "type": "module",
   "main": "index.js",
   "bin": {
-    "codecov-mcp-server": "build/index.js"
+    "stedwick-codecov-mcp-server": "build/index.js"
   },
   "files": [
     "build"
